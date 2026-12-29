@@ -1,9 +1,9 @@
--- Tables used:
+**Tables used:**
 
--- Orders:
--- Column          Type
--- orderir         bigint
--- ordertimestamp  timestamp with time zone
--- totalamount     double precision
--- status          text
+**Orders**
+  Column:         Type:
+  orderir         bigint
+  ordertimestamp  timestamp with time zone
+  totalamount     double precision
+  status          text
 
